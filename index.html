@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Madina Masjid Lalbazar</title>
+  <link rel="stylesheet" href="main.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-content">
+        <h1 class="masjid-name"><span class="highlight">Madina Masjid</span> Lalbazar</h1>
+
+        <!-- Islamic calendar (English + Urdu) -->
+        <div id="islamic-calendar" class="islamic-calendar" aria-live="polite">
+          <div class="cal-row">
+            <span class="cal-label">Hijri (EN):</span>
+            <span class="cal-value" id="hijri-en">—</span>
+          </div>
+          <div class="cal-row">
+            <span class="cal-label">هجری (UR):</span>
+            <span class="cal-value" id="hijri-ur">—</span>
+          </div>
+          <div class="cal-row muted">
+            <span class="cal-label">Gregorian:</span>
+            <span class="cal-value" id="gregorian">—</span>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <section id="about">
+        <h2>About the Masjid</h2>
+        <p>
+          Madina Masjid Lalbazar is a community mosque serving worshippers and
+          the neighborhood with regular prayers, educational programs and
+          community support. Everyone is welcome.
+        </p>
+      </section>
+
+      <section id="prayer-times">
+        <h2>Prayer Times</h2>
+        <table class="prayer-times" aria-label="Daily prayer times">
+          <thead>
+            <tr>
+              <th>Prayer</th>
+              <th>Time</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Fajr</td>
+              <td>05:00</td>
+            </tr>
+            <tr>
+              <td>Dhuhr</td>
+              <td>12:30</td>
+            </tr>
+            <tr>
+              <td>Asr</td>
+              <td>15:45</td>
+            </tr>
+            <tr>
+              <td>Maghrib</td>
+              <td>18:10</td>
+            </tr>
+            <tr>
+              <td>Isha</td>
+              <td>19:30</td>
+            </tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section id="events">
+        <h2>Upcoming Events</h2>
+        <ul>
+          <li><strong class="highlight">Friday Sermon:</strong> Weekly khutbah after Dhuhr</li>
+          <li><strong class="highlight">Quran Class:</strong> Every Saturday morning</li>
+          <li><strong class="highlight">Community Iftar:</strong> During Ramadan</li>
+        </ul>
+      </section>
+
+      <!-- Library section: list of books (20) -->
+      <section id="library" aria-labelledby="library-heading">
+        <h2 id="library-heading">Library</h2>
+        <p>Our library holds religious and educational books. Status shows whether the book is available or coming soon.</p>
+
+        <div class="library-grid" role="list">
+          <article class="book-card" role="listitem">
+            <h3 class="book-title">Tafsir Ibn Kathir (Vol. 1)</h3>
+            <p class="book-meta">Author: Ismāʿīl ibn Kāthir — 2006</p>
+            <span class="status-badge available">Available</span>
+          </article>
+
+          <article class="book-card" role="listitem">
+            <h3 class="book-title">Riyad as-Salihin</h3>
+            <p class="book-meta">Author: Imam Nawawi — 1998</p>
+            <span class="status-badge available">Available</span>
+          </article>
+
+          <article class="book-card" role="listitem">
+            <h3 class="book-title">Forty Hadith (An-Nawawi)</h3>
+            <p class="book-meta">Author: Imam Nawawi — 2010</p>
+            <span class="status-badge available">Available</span>
+          </article>
+
+          <article class="book-card" role="listitem">
+            <h3 class="book-title">Sealed Nectar (Ar-Raheeq Al-Makhtum)</h3>
+            <p class="book-meta">Author: Safi-ur-Rahman Mubarakpuri — 2002</p>
+            <span class="status-badge available">Available</span>
+          </article>
+
+          <article class="book-card" role="listitem">
+            <h3 class="book-title">Tafsir al-Jalalayn</h3>
+            <p class="book-meta">Author: Jalalayn — 1995</p>
+            <span class="status-badge coming-soon">Coming Soon</span>
+          </article>
+
+          <article class="book-card" role="listitem">
+            <h3 class="book-title">Fiqh Us-Sunnah</h3>
+            <p class="book-meta">Author: Sayyid Sabiq — 2001</p>
+            <span class="status-badge available">Available</span>
+          </article>
+
+          <article class="book-card" role="listitem">
+            <h3 class="book-title">Islamic Jurisprudence (Introduction)</h3>
+            <p class="book-meta">Author: Various — 2015</p>
+            <span class="status-badge available">Available</span>
+          </article>
+
+          <article class="book-card" role="listitem">
+            <h3 class="book-title">Purification and Prayer</h3>
+            <p class="book-meta">Author: A. H. Johns — 2018</p>
+            <span class="status-badge coming-soon">Coming Soon</span>
+          </article>
+
+          <article class="book-card" role="listitem">
+            <h3 class="book-title">Stories of the Prophets</h3>
+            <p class="book-meta">Author: Ibn Kathir — 2009</p>
+            <span class="status-badge available">Available</span>
+          </article>
+
+          <article class="book-card" role="listitem">
+            <h3 class="book-title">The Seerah: Life of the Prophet</h3>
+            <p class="book-meta">Author: Leila Azzam — 2012</p>
+            <span class="status-badge available">Available</span>
+          </article>
+
+          <article class="book-card" role="listitem">
+            <h3 class="book-title">Belief and Creed</h3>
+            <p class="book-meta">Author: Various — 2011</p>
+            <span class="status-badge coming-soon">Coming Soon</span>
+          </article>
+
+          <article class="book-card" role="listitem">
+            <h3 class="book-title">A Brief Guide to Islam</h3>
+            <p class="book-meta">Author: M. I. Khan — 2007</p>
+            <span class="status-badge available">Available</span>
+          </article>
+
+          <article class="book-card" role="listitem">
+            <h3 class="book-title">Adab (Islamic Manners)</h3>
+            <p class="book-meta">Author: Imam Tirmidhi — 2004</p>
+            <span class="status-badge available">Available</span>
+          </article>
+
+          <article class="book-card" role="listitem">
+            <h3 class="book-title">Islamic Ethics</h3>
+            <p class="book-meta">Author: A. Siddiqui — 2017</p>
+            <span class="status-badge coming-soon">Coming Soon</span>
+          </article>
+
+          <article class="book-card" role="listitem">
+            <h3 class="book-title">Tafsir Ma'ariful Quran</h3>
+            <p class="book-meta">Author: Mufti Muhammad Shafi — 1999</p>
+            <span class="status-badge available">Available</span>
+          </article>
+
+          <article class="book-card" role="listitem">
+            <h3 class="book-title">Principles of Tafsir</h3>
+            <p class="book-meta">Author: S. Ali — 2013</p>
+            <span class="status-badge available">Available</span>
+          </article>
+
+          <article class="book-card" role="listitem">
+            <h3 class="book-title">Sufism: An Introduction</h3>
+            <p class="book-meta">Author: H. Smith — 2014</p>
+            <span class="status-badge coming-soon">Coming Soon</span>
+          </article>
+
+          <article class="book-card" role="listitem">
+            <h3 class="book-title">Children's Quran Stories</h3>
+            <p class="book-meta">Author: A. Ahmed — 2016</p>
+            <span class="status-badge available">Available</span>
+          </article>
+
+          <article class="book-card" role="listitem">
+            <h3 class="book-title">Arabic Grammar for Beginners</h3>
+            <p class="book-meta">Author: M. Hasan — 2020</p>
+            <span class="status-badge available">Available</span>
+          </article>
+
+          <article class="book-card" role="listitem">
+            <h3 class="book-title">Quran Recitation Guide</h3>
+            <p class="book-meta">Author: U. Rahman — 2019</p>
+            <span class="status-badge coming-soon">Coming Soon</span>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact">
+        <h2>Contact & Visit</h2>
+        <p>Address: Lalbazar</p>
+        <p>Phone: <a href="tel:+91">+910000000</a></p>
+      </section>
+
+      <!-- Teacher profiles -->
+      <section id="Imam " aria-labelledby="Imam-heading">
+        <h2 id="teachers-heading">Imam </h2>
+        <p>Our head teachers lead the educational programs at the masjid.</p>
+
+        <div class="teachers">
+          <article class="teacher">
+            <img src="images/teacher1.jpg" alt="To be desided " class="teacher-photo" />
+            <h3 class="teacher-name">Sheikh Ahmad Khan</h3>
+            <p class="teacher-role">Head Teacher — Quran &amp; Tafsir</p>
+            <p class="teacher-bio">Sheikh Ahmad has over 15 years of teaching experience in Quranic sciences and classical tafsir.</p>
+          </article>
+
+          <article class="teacher">
+            <img src="images/teacher2.jpg" alt="To be desided " class="teacher-photo" />
+            <h3 class="teacher-name">To be desided </h3>
+            <p class="teacher-role">Head Teacher — Hadith &amp; Arabic</p>
+            <p class="teacher-bio">Ustadah Fatima specializes in hadith studies and Arabic language instruction for all ages.</p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; <span id="year"></span> Madina Masjid Lalbazar. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script>
+      // Set current year in footer
+      document.getElementById('year').textContent = new Date().getFullYear();
+
+      // Fill Islamic (Hijri) dates in English and Urdu using Intl (if available)
+      (function () {
+        const today = new Date();
+        const elEn = document.getElementById('hijri-en');
+        const elUr = document.getElementById('hijri-ur');
+        const elGr = document.getElementById('gregorian');
+
+        // Gregorian (user locale)
+        if (elGr) {
+          elGr.textContent = new Intl.DateTimeFormat(navigator.language || 'en-US', {
+            weekday: 'short', year: 'numeric', month: 'short', day: 'numeric'
+          }).format(today);
+        }
+
+        try {
+          if (elEn) {
+            const hijriEn = new Intl.DateTimeFormat('en-u-ca-islamic', {
+              day: 'numeric', month: 'long', year: 'numeric'
+            }).format(today);
+            elEn.textContent = hijriEn;
+          }
+
+          if (elUr) {
+            const hijriUr = new Intl.DateTimeFormat('ur-u-ca-islamic', {
+              day: 'numeric', month: 'long', year: 'numeric'
+            }).format(today);
+            elUr.textContent = hijriUr;
+          }
+        } catch (e) {
+          // Fallback simple message if Intl with islamic calendar not supported
+          if (elEn) elEn.textContent = 'Not supported in this browser';
+          if (elUr) elUr.textContent = 'اس براؤزر میں معاونت نہیں ہے';
+        }
+      })();
+    </script>
+  </body>
+</html>
